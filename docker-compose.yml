@@ -1,0 +1,21 @@
+# Runs the whole app: docker compose up --build, then open http://localhost:8000
+services:
+  ndvi:
+    build: ./ndvi-service
+    volumes:
+      - app-data:/data
+    restart: unless-stopped
+  backend:
+    build: ./backend
+    depends_on:
+      - ndvi
+    ports:
+      - "8000:8000"
+    environment:
+      # Set to true when the site is served over HTTPS.
+      COOKIE_SECURE: "false"
+    volumes:
+      - app-data:/data
+    restart: unless-stopped
+volumes:
+  app-data:

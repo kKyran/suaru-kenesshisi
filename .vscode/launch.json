@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "NDVI сервисі (Python)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["main:app", "--host", "127.0.0.1", "--port", "8001"],
+      "cwd": "${workspaceFolder}/ndvi-service",
+      "python": "${workspaceFolder}/ndvi-service/.venv/Scripts/python.exe",
+      "justMyCode": true
+    },
+    {
+      "name": "Backend (Spring Boot)",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "kz.suaru.IrrigationApplication",
+      "projectName": "irrigation-backend",
+      "cwd": "${workspaceFolder}/backend"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Суару кеңесшісі (толық)",
+      "configurations": ["NDVI сервисі (Python)", "Backend (Spring Boot)"],
+      "stopAll": true
+    }
+  ]
+}

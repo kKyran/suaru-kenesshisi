@@ -1,0 +1,9 @@
+fastapi
+joblib
+numpy
+pandas
+pyproj
+rasterio
+requests
+scikit-learn==1.9.1
+uvicorn

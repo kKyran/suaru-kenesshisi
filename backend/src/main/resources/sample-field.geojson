@@ -1,0 +1,34 @@
+{
+ "type": "Feature",
+ "properties": {
+  "name": "sample_field_maktaaral",
+  "note": "Illustrative parcel; crop not confirmed"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     68.348586,
+     40.779181
+    ],
+    [
+     68.351292,
+     40.781178
+    ],
+    [
+     68.355598,
+     40.777059
+    ],
+    [
+     68.35301,
+     40.775152
+    ],
+    [
+     68.348586,
+     40.779181
+    ]
+   ]
+  ]
+ }
+}

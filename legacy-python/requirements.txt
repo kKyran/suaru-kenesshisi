@@ -1,0 +1,8 @@
+fastapi
+matplotlib
+numpy
+pandas
+pyproj
+rasterio
+requests
+uvicorn

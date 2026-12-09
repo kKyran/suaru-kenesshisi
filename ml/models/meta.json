@@ -1,0 +1,248 @@
+{
+  "features": [
+    "lat",
+    "lon",
+    "elevation",
+    "fc",
+    "wp",
+    "sm_0_7",
+    "sm_7_28",
+    "sm_28_100",
+    "sm_0_100",
+    "rel_wetness",
+    "trend3",
+    "trend7",
+    "p_past7",
+    "p_past30",
+    "et0_past7",
+    "et0_past30",
+    "p_fut",
+    "et0_fut",
+    "pmax_fut",
+    "rain_days_fut",
+    "tmax_fut",
+    "tmin_fut",
+    "rh_fut",
+    "wind_fut",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "hybrid_features": [
+    "lat",
+    "lon",
+    "elevation",
+    "fc",
+    "wp",
+    "sm_0_7",
+    "sm_7_28",
+    "sm_28_100",
+    "sm_0_100",
+    "rel_wetness",
+    "trend3",
+    "trend7",
+    "p_past7",
+    "p_past30",
+    "et0_past7",
+    "et0_past30",
+    "p_fut",
+    "et0_fut",
+    "pmax_fut",
+    "rain_days_fut",
+    "tmax_fut",
+    "tmin_fut",
+    "rh_fut",
+    "wind_fut",
+    "doy_sin",
+    "doy_cos",
+    "fao_delta"
+  ],
+  "horizons": [
+    1,
+    3,
+    7
+  ],
+  "train_years": [
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "fao56": {
+    "1": {
+      "kc": 0.55,
+      "p": 0.45
+    },
+    "3": {
+      "kc": 0.6,
+      "p": 0.4
+    },
+    "7": {
+      "kc": 0.65,
+      "p": 0.4
+    }
+  },
+  "sites": {
+    "maktaaral": [
+      40.85,
+      68.35
+    ],
+    "shardara": [
+      41.25,
+      67.97
+    ],
+    "sairam": [
+      42.3,
+      69.75
+    ],
+    "otyrar": [
+      42.85,
+      68.3
+    ],
+    "kyzylorda": [
+      44.85,
+      65.5
+    ],
+    "zhalagash": [
+      45.08,
+      64.67
+    ],
+    "kazaly": [
+      45.76,
+      62.1
+    ],
+    "taraz": [
+      42.9,
+      71.4
+    ],
+    "shu": [
+      43.6,
+      73.76
+    ],
+    "esik": [
+      43.35,
+      77.4
+    ],
+    "karatal": [
+      45.0,
+      78.0
+    ],
+    "zharkent": [
+      44.17,
+      80.0
+    ],
+    "kostanay": [
+      53.2,
+      63.6
+    ],
+    "akmola": [
+      51.6,
+      69.5
+    ],
+    "petropavl": [
+      54.8,
+      69.2
+    ],
+    "pavlodar": [
+      52.3,
+      76.9
+    ],
+    "semey": [
+      50.4,
+      80.2
+    ],
+    "oskemen": [
+      49.9,
+      82.6
+    ],
+    "oral": [
+      51.2,
+      51.4
+    ],
+    "aktobe": [
+      50.3,
+      57.2
+    ]
+  },
+  "site_bounds": {
+    "akmola": {
+      "fc": 0.368,
+      "wp": 0.23
+    },
+    "aktobe": {
+      "fc": 0.326,
+      "wp": 0.1596
+    },
+    "esik": {
+      "fc": 0.419,
+      "wp": 0.197
+    },
+    "karatal": {
+      "fc": 0.403,
+      "wp": 0.278
+    },
+    "kazaly": {
+      "fc": 0.226,
+      "wp": 0.162
+    },
+    "kostanay": {
+      "fc": 0.442,
+      "wp": 0.282
+    },
+    "kyzylorda": {
+      "fc": 0.223,
+      "wp": 0.175
+    },
+    "maktaaral": {
+      "fc": 0.296,
+      "wp": 0.149
+    },
+    "oral": {
+      "fc": 0.45,
+      "wp": 0.279
+    },
+    "oskemen": {
+      "fc": 0.376,
+      "wp": 0.169
+    },
+    "otyrar": {
+      "fc": 0.267,
+      "wp": 0.157
+    },
+    "pavlodar": {
+      "fc": 0.257,
+      "wp": 0.157
+    },
+    "petropavl": {
+      "fc": 0.441,
+      "wp": 0.282
+    },
+    "sairam": {
+      "fc": 0.407,
+      "wp": 0.148
+    },
+    "semey": {
+      "fc": 0.333,
+      "wp": 0.209
+    },
+    "shardara": {
+      "fc": 0.313,
+      "wp": 0.19
+    },
+    "shu": {
+      "fc": 0.345,
+      "wp": 0.187
+    },
+    "taraz": {
+      "fc": 0.346,
+      "wp": 0.15
+    },
+    "zhalagash": {
+      "fc": 0.324,
+      "wp": 0.276
+    },
+    "zharkent": {
+      "fc": 0.311,
+      "wp": 0.247
+    }
+  }
+}

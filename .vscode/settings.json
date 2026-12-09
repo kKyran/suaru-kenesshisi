@@ -1,0 +1,12 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/ndvi-service/.venv/Scripts/python.exe",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.import.maven.enabled": true,
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-25",
+      "path": "C:\\Users\\kyran\\.jdks\\openjdk-25.0.2",
+      "default": true
+    }
+  ]
+}

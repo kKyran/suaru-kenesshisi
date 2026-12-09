@@ -1,0 +1,8 @@
+backend/target/
+**/.venv/
+**/__pycache__/
+data/app.db
+data/ndvi_cache/
+data/weather_cache/
+ml/cache/
+data/soil_cache/
